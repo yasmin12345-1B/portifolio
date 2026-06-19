@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio Python</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #1e1e2f, #2a2a40);
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #ccc;
+    }
+
+    .links-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      padding: 2rem;
+    }
+
+    .link-card {
+      background: #2f2f4f;
+      border-radius: 12px;
+      padding: 1.5rem;
+      width: 220px;
+      text-align: center;
+      transition: transform 0.3s ease, background 0.3s ease;
+      cursor: pointer;
+    }
+
+    .link-card:hover {
+      transform: translateY(-8px);
+      background: #3a3a5f;
+    }
+
+    .link-card a {
+      text-decoration: none;
+      color: #00ffcc;
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Meu Portfólio Python</h1>
+    <p>Links úteis e projetos relacionados a Python</p>
+  </header>
+
+  <section class="links-container">
+    <div class="link-card">
+      <a href="https://www.python.org" target="_blank">Site Oficial Python</a>
+    </div>
+    <div class="link-card">
+      <a href="https://docs.python.org/3/" target="_blank">Documentação Python</a>
+    </div>
+    <div class="link-card">
+      <a href="https://pypi.org/" target="_blank">PyPI Pacotes</a>
+    </div>
+    <div class="link-card">
+      <a href="https://realpython.com/" target="_blank">Tutoriais Real Python</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 - Portfólio Python criado por Enzo</p>
+  </footer>
+
+  <script>
+    // Exemplo simples de interação JS
+    const cards = document.querySelectorAll('.link-card');
+    cards.forEach(card => {
+      card.addEventListener('click', () => {
+        card.style.background = '#00ffcc';
+        card.style.color = '#000';
+        setTimeout(() => {
+          card.style.background = '#2f2f4f';
+          card.style.color = '#fff';
+        }, 500);
+      });
+    });
+  </script>
+</body>
+</html>
